@@ -329,7 +329,7 @@ object GmailOAuthSender {
 
     fun formatApiError(e: ApiException): String {
         return when (e.statusCode) {
-            10 -> "Google OAuth setup incomplete for this APK (code 10). Add package 'com.aistudio.lockguard.kqtxmv' and its SHA-1 to project 'saifulwp'."
+            10 -> "Google OAuth setup incomplete for this APK (code 10). Add package 'com.saifulwp.lockguard' and its SHA-1 to project 'saifulwp'."
             12500 -> "Google sign-in failed (code 12500). Check OAuth consent screen & test user list."
             12501 -> "Google sign-in cancelled."
             7 -> "Network error. Check internet connection and try again."
