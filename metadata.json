@@ -1,0 +1,6 @@
+{
+  "name": "LockGuard",
+  "description": "Anti-theft intruder capture and email alert security app using Device Admin and front-camera capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

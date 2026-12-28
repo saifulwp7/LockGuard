@@ -1,0 +1,135 @@
+<resources>
+    <string name="app_name">LockGuard</string>
+    <string name="device_admin_label">LockGuard Intruder Shield</string>
+    <string name="device_admin_description">Detects wrong PIN, pattern, or password unlock attempts so LockGuard can capture an intruder photo and alert you by email.</string>
+    <string name="device_admin_add_explanation">Enable Device Admin so LockGuard can detect failed screen unlock attempts and take an intruder photo.</string>
+
+    <string name="notif_channel_capture_name">Intruder Capture Service</string>
+    <string name="notif_channel_capture_desc">Active while capturing a security photo after a failed unlock attempt.</string>
+    <string name="notif_channel_alert_name">Intruder Security Alerts</string>
+    <string name="notif_channel_alert_desc">Alerts when an unauthorized unlock attempt is captured or email status changes.</string>
+
+    <string name="nav_shield">Shield</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="status_armed">ARMED</string>
+    <string name="status_setup_needed">SETUP REQUIRED</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_armed_subtitle">Watching unlock attempts in real time</string>
+    <string name="status_setup_subtitle">Complete the checklist below to enable full protection</string>
+    <string name="status_paused_subtitle">Monitoring is turned off right now</string>
+    <string name="action_resume_protection">Resume Protection</string>
+    <string name="action_pause_protection">Pause Protection</string>
+    <string name="cd_toggle_protection">Toggle LockGuard intruder protection</string>
+
+    <string name="action_test_capture">Run Test Capture</string>
+    <string name="action_capturing">Capturing Photo…</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_enable">Enable</string>
+    <string name="action_deactivate">Deactivate</string>
+    <string name="action_retry_email">Retry Email</string>
+    <string name="action_share_email">Share via Email App</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_view_all">View All</string>
+    <string name="action_open_settings">App Settings</string>
+
+    <string name="checklist_title">Protection Readiness</string>
+    <string name="check_camera_title">Camera Permission</string>
+    <string name="check_camera_desc">Captures a photo when unlock fails</string>
+    <string name="check_admin_title">Device Admin Access</string>
+    <string name="check_admin_desc">Required to detect wrong unlock attempts</string>
+    <string name="check_notif_title">Alert Notifications</string>
+    <string name="check_notif_desc">Shows capture progress and delivery status</string>
+    <string name="check_email_title">Alert Email Setup</string>
+    <string name="check_email_desc">Sends captured photos straight to your inbox</string>
+
+    <string name="badge_ready">READY</string>
+    <string name="badge_missing">ACTION</string>
+    <string name="badge_optional">OPTIONAL</string>
+
+    <string name="stat_captures">Captures</string>
+    <string name="stat_intruders">Intruders</string>
+    <string name="stat_emailed">Emailed</string>
+
+    <string name="recent_alerts_title">Recent Activity</string>
+    <string name="empty_alerts_title">No Intruders Detected</string>
+    <string name="empty_alerts_desc">Your device is quiet. Run a test capture to verify your camera and email pipeline.</string>
+
+    <string name="alerts_screen_title">Intruder Log</string>
+    <string name="filter_all">All</string>
+    <string name="filter_intruder">Intruder</string>
+    <string name="filter_test">Test</string>
+    <string name="filter_sent">Sent</string>
+    <string name="filter_pending">Pending</string>
+
+    <string name="detail_title">Capture Details</string>
+    <string name="detail_delete_title">Delete capture?</string>
+    <string name="detail_delete_message">This permanently deletes the photo and log entry from your device.</string>
+    <string name="detail_no_photo">No photo available for this event.</string>
+
+    <string name="settings_title">Email &amp; Rules</string>
+    <string name="settings_rules_section">Capture Rules</string>
+    <string name="settings_admin_section">Device Admin &amp; Permissions</string>
+    <string name="label_protection_enabled">Intruder Protection</string>
+    <string name="label_auto_email">Auto-send Email Alert</string>
+    <string name="label_threshold">Failed Attempts Before Capture</string>
+    <string name="label_camera_lens">Camera Sensor</string>
+    <string name="label_front_camera">Front Camera</string>
+    <string name="label_back_camera">Back Camera</string>
+    <string name="label_security_note">On Android 14+, background camera capture may be restricted by battery or OS privacy rules unless Device Admin exemptions apply. Use Run Test Capture anytime to verify.</string>
+    <string name="cd_hero_banner">LockGuard security shield background banner</string>
+    <string name="cd_empty_shield">Protected translucent emerald shield illustration</string>
+    <string name="cd_captured_photo">Captured intruder photo</string>
+
+    <string name="action_allow_continue">Allow &amp; Continue</string>
+    <string name="action_not_now">Not Now</string>
+    <string name="action_close">Close</string>
+    <string name="action_contact_support">Contact Support</string>
+    <string name="action_privacy_policy">Privacy Policy</string>
+    <string name="action_manage_subscription">Manage Subscription</string>
+    <string name="action_delete_all">Delete All</string>
+    <string name="action_delete_all_captures">Delete All Captures</string>
+
+    <string name="support_email">saifulwp365@gmail.com</string>
+    <string name="subscription_auto_renew_note">Subscription renews automatically via Google Play unless cancelled before the renewal date. Cancel anytime in Play Store Subscriptions.</string>
+
+    <string name="disclosure_camera_title">Camera Permission Notice</string>
+    <string name="disclosure_camera_body">LockGuard uses your camera to capture an intruder photo after failed screen unlock attempts or when you tap Run Test Capture.</string>
+    <string name="disclosure_camera_bullets">• Photos are saved privately inside LockGuard storage.\n• Photos are sent only to your own connected Gmail or Google Drive.\n• LockGuard has no external servers and never shares your photos with third parties.</string>
+
+    <string name="disclosure_admin_title">Device Admin Notice</string>
+    <string name="disclosure_admin_body">LockGuard requests Device Admin access solely to detect failed PIN, pattern, or password unlock attempts using the watch-login policy.</string>
+    <string name="disclosure_admin_bullets">• LockGuard cannot read your password, lock your phone, or erase your data.\n• To uninstall LockGuard later, deactivate Device Admin first in Settings.\n• You can disable Device Admin at any time.</string>
+
+    <string name="disclosure_location_title">Location Permission Notice</string>
+    <string name="disclosure_location_body">LockGuard optionally reads your device location while capturing an alert so it can include a place name and map link in your email.</string>
+    <string name="disclosure_location_bullets">• Location is attached ONLY when your phone GPS/Location toggle is ON.\n• If GPS/Location is OFF, no location is collected or sent.\n• LockGuard never requests background location tracking or shares location with third parties.</string>
+
+    <string name="uninstall_guide_title">How to Uninstall</string>
+    <string name="uninstall_guide_desc">When Device Admin is active, Android blocks uninstalling. Tap Deactivate above first, then uninstall LockGuard from your phone settings.</string>
+
+    <string name="settings_privacy_section">Privacy, Data &amp; About</string>
+    <string name="delete_all_title">Delete all captures?</string>
+    <string name="delete_all_message">This permanently deletes %1$d log entries and all locally stored intruder photos from this device.</string>
+    <string name="delete_all_cloud_note">Emails already sent and files already uploaded to Google Drive are not affected.</string>
+    <string name="delete_all_subtitle_empty">No saved photos or log entries</string>
+    <string name="delete_all_subtitle_count">Remove %1$d saved entries &amp; local photos</string>
+    <string name="label_app_version">Version %1$s (%2$d)</string>
+    <string name="privacy_summary_note">No LockGuard servers. Alerts go only to your own Gmail &amp; Google Drive.</string>
+
+    <string name="privacy_policy_title">LockGuard Privacy Policy</string>
+    <string name="privacy_policy_updated">Effective: December 2026</string>
+    <string name="privacy_section_data_title">1. Data LockGuard Accesses</string>
+    <string name="privacy_section_data_body">Camera: Captures photos after failed unlock attempts or manual test captures.\nLocation (Optional): Reads a one-time foreground place name and coordinates only when permission is granted and phone GPS/Location is ON.\nGoogle Account (gmail.send &amp; drive.file): Used solely to email alert photos to yourself and optionally back them up to your Google Drive.\nBilling: Google Play Billing verifies your optional Pro subscription status.</string>
+    <string name="privacy_section_storage_title">2. Zero Third-Party Storage</string>
+    <string name="privacy_section_storage_body">LockGuard does not operate backend servers and never collects, sells, or shares your photos, location, or email data. All captures stay in private device storage unless dispatched directly to your own connected Gmail or Google Drive folder.</string>
+    <string name="privacy_section_permissions_title">3. Device Admin &amp; Foreground Service</string>
+    <string name="privacy_section_permissions_body">Device Admin uses only the watch-login policy to detect failed screen unlocks. A camera foreground service runs briefly only while capturing an alert photo. No broad storage or background location permissions are requested.</string>
+    <string name="privacy_section_control_title">4. Your Control &amp; Data Deletion</string>
+    <string name="privacy_section_control_body">You can delete individual captures, tap Delete All Captures in Settings, disconnect your Google account, revoke access in Google Account Security, deactivate Device Admin, or uninstall LockGuard at any time.</string>
+    <string name="privacy_section_contact_title">5. Support &amp; Contact</string>
+    <string name="privacy_section_contact_body">For privacy questions, data inquiries, or support, contact: %1$s</string>
+</resources>
